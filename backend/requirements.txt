@@ -1,0 +1,21 @@
+# NeuroSense Backend Dependencies (Production / AWS)
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+sqlalchemy
+psycopg2-binary
+pydantic
+joblib
+numpy
+pandas
+scikit-learn
+tensorflow
+opencv-python-headless
+librosa
+opensmile
+boto3
+groq
+shap
+matplotlib
+Pillow
